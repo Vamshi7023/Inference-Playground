@@ -1,0 +1,55 @@
+/* =========================================
+   Text Input Panel — Styles
+   ========================================= */
+
+/* ---- Text Input ---- */
+.text-input-area {
+  padding: 16px 20px 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.prompt-input {
+  width: 100%;
+  min-height: 140px;
+  padding: 16px;
+  border: 1px solid var(--pg-border);
+  border-radius: var(--pg-radius-sm);
+  background: var(--pg-bg);
+  color: var(--pg-text);
+  font-family: var(--pg-font);
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  transition: border-color 0.3s var(--pg-ease), box-shadow 0.3s var(--pg-ease);
+  outline: none;
+}
+
+.prompt-input::placeholder {
+  color: var(--pg-text-muted);
+}
+
+.prompt-input:focus {
+  border-color: var(--pg-accent);
+  box-shadow: 0 0 0 3px var(--pg-accent-glow);
+}
+
+.prompt-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.char-count {
+  display: flex;
+  justify-content: flex-end;
+  padding: 6px 0;
+  font-size: 11px;
+  color: var(--pg-text-muted);
+  font-family: var(--pg-mono);
+}
+
+.prompt-input:focus-visible {
+  border-color: var(--pg-accent);
+  box-shadow: 0 0 0 3px var(--pg-accent-glow);
+}
