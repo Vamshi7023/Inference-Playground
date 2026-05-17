@@ -18,16 +18,18 @@ function formatTime(seconds: number) {
 }
 
 export default function PerformanceMetrics({
-  tokenCount,
-  tokensPerSecond,
-  elapsedTime,
-  isStreaming,
-  error,
-  errorType,
-  onRetry,
+  tokenCount: _tokenCount,
+  tokensPerSecond: _tokensPerSecond,
+  elapsedTime: _elapsedTime,
+  isStreaming: _isStreaming,
+  error: _error,
+  errorType: _errorType,
+  onRetry: _onRetry,
   simulateFailure,
   onSimulateFailureChange,
 }: PerformanceMetricsProps) {
+  void _tokenCount; void _tokensPerSecond; void _elapsedTime;
+  void _isStreaming; void _error; void _errorType; void _onRetry;
   return (
     <>
       {/* Failure Simulation Toggle (header widget) */}
